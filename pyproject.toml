@@ -1,0 +1,17 @@
+[project]
+name = "solo-leveling"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Tony Kim",email = "doyo909@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "pyside6 (>=6.10.1,<7.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
